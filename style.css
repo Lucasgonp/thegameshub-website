@@ -136,3 +136,13 @@ h1, h2, h3 {
 .notfound { text-align: center; margin: 0 auto; }
 .notfound .lost { display: block; margin: 0 auto 16px; transform: rotate(-12deg); filter: grayscale(.6); }
 .notfound .cta { margin-top: 16px; }
+
+.notice {
+  margin-block: 20px;
+  padding: 14px 18px;
+  border-left: 4px solid var(--accent-text);
+  background: var(--surface);
+  color: var(--sec);
+  font-size: 16px;
+}
+.notice a { font-weight: 700; }
